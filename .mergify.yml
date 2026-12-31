@@ -1,0 +1,6 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @release-99748
+queue_rules:
+  - name: default
